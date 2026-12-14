@@ -199,8 +199,6 @@ ReactとRuby on Railsを組み合わせた開発経験が不足しているた�
 
 【これらの懸念に対して】
 - ReactとRuby on Railsの理解を深め、基本的な機能から段階的に実装していきます。該当する技術記事を積極的に閲覧します。
-<<<<<<< Updated upstream
-=======
 
 - 外部APIについては、実装前に料金体系・無料利用枠・利用条件などを調査し、継続的な運用が実現できるかを確認します。
 
@@ -210,4 +208,3 @@ ReactとRuby on Railsを組み合わせた開発経験が不足しているた�
 
 ### 画面遷移図
 - Figma : https://www.figma.com/design/PtpNoyMCwpGyO25BP1BfZD/camper_app-%E7%94%BB%E9%9D%A2%E9%81%B7%E7%A7%BB%E5%9B%B3?node-id=2018-224&p=f&t=yFKYoaSZdrGzqXHy-0
->>>>>>> Stashed changes
