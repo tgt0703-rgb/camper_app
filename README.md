@@ -208,3 +208,6 @@ ReactとRuby on Railsを組み合わせた開発経験が不足しているた�
 
 ### 画面遷移図
 - Figma : https://www.figma.com/design/PtpNoyMCwpGyO25BP1BfZD/camper_app-%E7%94%BB%E9%9D%A2%E9%81%B7%E7%A7%BB%E5%9B%B3?node-id=2018-224&p=f&t=yFKYoaSZdrGzqXHy-0
+
+### ER図
+- dbdiagram.io : https://dbdiagram.io/d/6b20b3da772b8213811dc559
