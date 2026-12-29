@@ -1,7 +1,23 @@
+import { useEffect, useState } from 'react'
 import heroImage from './assets/camper-safe-hero.jpg'
 import './App.css'
 
 function App() {
+  const [apiMessage, setApiMessage] = useState('APIに接続中...')
+
+  useEffect(() => {
+    const apiUrl = import.meta.env.VITE_API_BASE_URL
+
+    fetch(`${apiUrl}/api/v1/hello`)
+      .then((response) => {
+        if (!response.ok) {
+          throw new Error('API接続に失敗しました')
+        }
+        return response.json()
+      })
+      .then((data) => setApiMessage(data.message))
+      .catch(() => setApiMessage('APIに接続できませんでした'))
+  }, [])
   return (
     <div className="top-page">
       <header className="header">
@@ -96,6 +112,7 @@ function App() {
           </a>
         </section>
       </main>
+      <p className="api-status">{apiMessage}</p>
 
       <footer className="footer">
         <p>© 2026 Camper Safe</p>
